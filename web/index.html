@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>题炼 · 离线刷题</title>
+<meta name="description" content="导入 HTML 题库，离线刷题：错题本、笔记、搜索、顺序练习、题型练习、模拟考试">
+<meta name="theme-color" content="#2F4F7F">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg">
+<link rel="apple-touch-icon" href="./assets/icons/icon.svg">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="题炼">
+<link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body>
+<div id="app">
+  <main id="view">
+    <div class="empty">
+      <div class="empty-ic">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3.2 3.2 8 12 12.8 20.8 8 12 3.2Z"/><path d="M3.2 12 12 16.8 20.8 12"/><path d="M3.2 16 12 20.8 20.8 16"/></svg>
+      </div>
+      <div class="empty-title">正在打开题炼…</div>
+      <div class="empty-desc">首次加载本地题库</div>
+    </div>
+  </main>
+  <nav id="tabbar" class="tabbar" hidden></nav>
+</div>
+<noscript>题炼需要启用 JavaScript 才能运行。</noscript>
+<script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

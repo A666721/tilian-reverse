@@ -1,0 +1,26 @@
+{
+  "name": "题炼 · 离线刷题",
+  "short_name": "题炼",
+  "description": "导入 HTML 题库，离线刷题：错题本、笔记、搜索、顺序练习、题型练习、模拟考试",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F5F9",
+  "theme_color": "#2F4F7F",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

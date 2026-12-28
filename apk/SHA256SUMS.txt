@@ -1,0 +1,6 @@
+bcb2701f945bb58f490c8335b270e91a2c9c8060842f73f875ad861a43819edc  题炼-1.2.0.apk
+
+# 说明：原始 APK（977,836 字节）为二进制文件，未放入本仓库。
+# 同内容安装包可从源码仓库的 Release 下载：
+# https://github.com/A666721/tilian/releases/download/apk-latest/tilian.apk
+# （与上表 APK 解包后逐文件一致、同一签名证书；整包 SHA-256 仅因签名块差异而不同）

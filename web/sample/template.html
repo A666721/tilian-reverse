@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>题库名称（示例模板）</title>
+<!--
+  题炼 · HTML 题库规范 v1 模板
+  ─────────────────────────────────────────────
+  1. 整个文件用一个 <section class="quiz-pack" data-title="题库名称"> 包住所有题目
+  2. 每道题是一个 <article class="quiz-item" data-type="题型" data-chapter="章节">：
+     - data-type 取值：single（单选）、multiple（多选）、judge（判断）、fill（填空）、short（简答）
+     - data-chapter 可省略
+  3. 题干写在 <div class="stem">...</div>，可用 <b> <sub> <sup> <br> 等简单标签
+  4. 选择题把选项写在 <ul class="options"><li data-label="A">...</li>...</ul>
+     判断题不需要写选项，答案直接写 对 或 错
+  5. 答案写在 <div class="answer" data-answer="...">：
+     - 单选：A；多选：ACD；判断：对 / 错
+     - 填空：答案用 | 分隔多个可接受写法，如 独特|特殊
+     - 简答：data-answer 写参考答案全文
+  6. 解析写在 <div class="analysis">...</div>，可省略
+  7. 也可以不写 data-answer，改为在正确选项的 <li> 上写 data-correct="true"
+-->
+<style>
+  body { font-family: system-ui, "Microsoft YaHei", sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; color: #1f2937; line-height: 1.7; }
+  .quiz-item { border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+  .stem { font-weight: 600; }
+  .answer, .analysis { font-size: 14px; color: #4b5563; margin-top: 6px; }
+</style>
+</head>
+<body>
+
+<section class="quiz-pack" data-title="我的题库名称">
+  <h1>我的题库名称</h1>
+
+  <!-- 1. 单选题 -->
+  <article class="quiz-item" data-type="single" data-chapter="第一章">
+    <div class="stem">这里写题干，例如：下列化合物中，沸点最高的是（　）。</div>
+    <ul class="options">
+      <li data-label="A">选项 A 的内容</li>
+      <li data-label="B">选项 B 的内容</li>
+      <li data-label="C">选项 C 的内容</li>
+      <li data-label="D">选项 D 的内容</li>
+    </ul>
+    <div class="answer" data-answer="A">A</div>
+    <div class="analysis">这里写解析：为什么选 A、其他选项错在哪。</div>
+  </article>
+
+  <!-- 2. 多选题（答案写多个字母，不加分隔符也可以，如 ACD） -->
+  <article class="quiz-item" data-type="multiple" data-chapter="第一章">
+    <div class="stem">这里写多选题题干。</div>
+    <ul class="options">
+      <li data-label="A">选项 A</li>
+      <li data-label="B">选项 B</li>
+      <li data-label="C">选项 C</li>
+      <li data-label="D">选项 D</li>
+    </ul>
+    <div class="answer" data-answer="ACD">ACD</div>
+    <div class="analysis">多选解析。</div>
+  </article>
+
+  <!-- 3. 判断题（不写 options，答案 对 / 错） -->
+  <article class="quiz-item" data-type="judge" data-chapter="第一章">
+    <div class="stem">这里写一个陈述句，让用户判断对错。</div>
+    <div class="answer" data-answer="对">对</div>
+    <div class="analysis">判断依据。</div>
+  </article>
+
+  <!-- 4. 填空题（多个可接受答案用 | 分隔） -->
+  <article class="quiz-item" data-type="fill" data-chapter="第二章">
+    <div class="stem">水的化学式是 ______。</div>
+    <div class="answer" data-answer="H2O">H2O</div>
+    <div class="analysis">水由氢、氧两种元素组成，化学式为 H<sub>2</sub>O。</div>
+  </article>
+
+  <!-- 5. 简答题（参考答案写完整，练习/考试时对照自评） -->
+  <article class="quiz-item" data-type="short" data-chapter="第二章">
+    <div class="stem">简述为什么……？</div>
+    <div class="answer" data-answer="这里写参考答案的完整内容。">这里写参考答案的完整内容。</div>
+    <div class="analysis">补充说明、评分要点或易错提示（可省略）。</div>
+  </article>
+</section>
+
+</body>
+</html>
